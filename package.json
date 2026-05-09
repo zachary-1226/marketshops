@@ -1,0 +1,12 @@
+{
+  "name": "marketshops",
+  "version": "1.0.0",
+  "description": "A lightweight and reliable e-commerce system.",
+  "author": "Zachary",
+  "scripts": {
+    "start": "python shop_manager.py runserver"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1"
+  }
+}
